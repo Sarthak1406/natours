@@ -16,7 +16,7 @@ const reviewRouter = require('./routes/reviewRoutes');
 const bookingRouter = require('./routes/bookingRoutes');
 const viewRouter = require('./routes/viewRoutes');
 
-// Start express app
+// Start express application
 const app = express();
 
 app.set('query parser', 'extended'); // Added for Express version: 5.1. It makes req.query to be parsed from string to object
